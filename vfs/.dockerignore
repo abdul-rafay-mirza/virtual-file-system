@@ -1,0 +1,7 @@
+*.o
+*.a
+*.img
+vfs_cli
+test_vfs
+test_asan
+docs

@@ -1,0 +1,8 @@
+openat(AT_FDCWD, "t.img", O_RDWR)       = 3
+flock(3, LOCK_EX|LOCK_NB)               = 0
+creat("t.img", 0644)                    = 4
+close(4)                                = 0
+fsync(3)                                = 0
+fsync(3)                                = 0
+close(3)                                = 0
++++ exited with 0 +++
