@@ -1,5 +1,0 @@
-File '/home/claude/vfs/src/vfs.c'
-Lines executed:88.30% of 393
-Branches executed:98.77% of 324
-Taken at least once:77.47% of 324
-Calls executed:98.95% of 95

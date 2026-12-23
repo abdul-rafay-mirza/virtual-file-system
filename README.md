@@ -126,11 +126,14 @@ design document and project report in `docs/` give the details.
 
 ## Project layout
 
-    include/vfs.h        public API
-    src/vfs.c            library
-    src/vfs_cli.c        command-line tool and shell
-    tests/test_vfs.c     library tests (TC01-TC07, EC01-EC05)
-    tests/shell_test.sh  scripted shell test
-    demo.sh              walkthrough used by `make demo`
-    Dockerfile           multi-stage build
-    docs/                design document, report, diagrams, test logs
+    vfs/
+    ├── include/
+    │   └── vfs.h            # public API
+    ├── src/
+    │   ├── vfs.c            # library
+    │   └── vfs_cli.c        # command-line tool and shell
+    ├── tests/
+    │   ├── test_vfs.c       # library tests (TC01-TC07, EC01-EC05)
+    │   └── shell_test.sh    # scripted shell test
+    ├── demo.sh              # walkthrough used by `make demo`
+    └── Dockerfile           # multi-stage build
